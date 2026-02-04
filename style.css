@@ -1,0 +1,30 @@
+body{
+font-family: 'Poppins', sans-serif;
+background:#f8f9fa;
+}
+
+.hero{
+background: linear-gradient(to right,#8360c3,#2ebf91);
+color:white;
+padding:90px 0;
+}
+
+.name{
+font-weight:bold;
+}
+
+.skill-card{
+border:none;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+background:#8360c3;
+color:white;
+}
+
+footer{
+letter-spacing:1px;
+}
